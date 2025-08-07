@@ -1,0 +1,167 @@
+/* Write your CSS code here. */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0px;
+}
+
+.app-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background-image: linear-gradient(
+    to right,
+    #ffebeb,
+    #ffeeee,
+    #ffc0bb,
+    #ffc0bb
+  );
+  background-size: cover;
+}
+
+.feedback-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 90vw;
+  padding: 5%;
+  border-radius: 15px;
+  background-color: #ffffff;
+}
+
+.feedback-question-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+}
+
+.feedback-question {
+  font-family: 'Roboto';
+  font-weight: 500;
+  color: #0f172a;
+  text-align: center;
+}
+
+.emojis-list {
+  display: flex;
+  justify-content: space-evenly;
+  align-items: flex-start;
+  gap: 40px;
+  list-style: none;
+  padding: 0;
+  margin: 24px 0 0 0;
+}
+
+.emoji-btn {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  background-color: transparent;
+  border-width: 0px;
+  cursor: pointer;
+}
+
+.emoji-name {
+  font-family: 'Roboto';
+  font-weight: 400;
+  color: #0f172a;
+}
+
+.feedback-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+}
+
+.feedback-heading {
+  font-family: 'Roboto';
+  font-weight: 600;
+  color: #0f172a;
+}
+
+.feedback-description {
+  font-family: 'Roboto';
+  font-weight: 400;
+  color: #1e293b;
+  text-align: center;
+}
+
+@media (max-width: 767px) {
+  .feedback-card {
+    width: 90%;
+  }
+
+  .feedback-question {
+    font-size: 5vw;
+  }
+
+  .emoji-btn {
+    width: 15vw;
+  }
+  .emoji-img {
+    width: 100%;
+  }
+
+  .emoji-name {
+    padding: 5%;
+    font-size: 3vw;
+  }
+
+  .love-emoji {
+    width: 20vw;
+    padding: 5%;
+  }
+
+  .feedback-heading {
+    font-size: 5vw;
+  }
+
+  .feedback-description {
+    font-size: 3vw;
+  }
+}
+
+@media (min-width: 768px) {
+  .feedback-card {
+    width: 60%;
+  }
+
+  .feedback-question {
+    font-size: 3vw;
+  }
+
+  .emoji-btn {
+    width: 8vw;
+  }
+  .emoji-img {
+    width: 100%;
+  }
+
+  .emoji-name {
+    padding: 5%;
+    font-size: 2vw;
+  }
+
+  .love-emoji {
+    width: 12vw;
+    padding: 5%;
+  }
+
+  .feedback-heading {
+    font-size: 3vw;
+  }
+
+  .feedback-description {
+    font-size: 2vw;
+  }
+}
